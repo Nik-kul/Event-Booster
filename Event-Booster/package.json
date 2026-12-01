@@ -1,0 +1,30 @@
+{
+  "name": "event-booster",
+  "version": "1.0.0",
+  "description": "My 4 semester project",
+  "scripts": {
+    "start": "parcel src/index.html",
+    "build": "parcel build src/index.html --public-url ./",
+    "preview": "node scripts/preview.mjs",
+    "test": "node scripts/test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nik-kul/Event-Booster.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Nik-kul/Event-Booster/issues"
+  },
+  "homepage": "https://github.com/Nik-kul/Event-Booster#readme",
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "tui-pagination": "^3.4.1"
+  },
+  "private": true
+}

@@ -1,0 +1,70 @@
+#pages {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:8px;
+  margin:72px 0 55px;
+  min-height:32px;
+}
+
+#pages button {
+  background:none;
+  color:white;
+  border:1px solid transparent;
+  border-radius:10px 0;
+  min-width:30px;
+  height:30px;
+  cursor:pointer;
+  padding:0 5px;
+  transition:color .2s,border-color .2s,transform .2s;
+}
+
+#pages button.active {
+  border-color:var(--pink);
+  color:var(--pink);
+  animation:page-in .3s;
+}
+
+#pages button:hover {
+  color:var(--pink);
+}
+
+#pages span {
+  font-size:13px;
+}
+
+@keyframes page-in {
+  from {
+    transform:scale(.8);
+  }
+  to {
+    transform:scale(1);
+  }
+}
+
+@media(max-width:767px) {
+  #pages {
+    gap:2px;
+    margin:45px 0;
+  }
+}
+
+#pages[hidden] { display: none; }
+#pages .tui-page-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 30px;
+  height: 30px;
+  color: white;
+  border: 1px solid transparent;
+  border-radius: 10px 0;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+}
+#pages .tui-page-btn:hover { color: var(--pink); }
+#pages .tui-is-selected { border-color: var(--pink); color: var(--pink); animation: page-in .3s; }
+#pages .tui-is-disabled, #pages .tui-prev, #pages .tui-next,
+#pages.at-start .tui-first, #pages.at-end .tui-last { display: none; }
+@media (max-width: 767px) { #pages .tui-page-btn { min-width: 25px; font-size: 12px; } }
