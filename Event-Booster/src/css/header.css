@@ -66,11 +66,41 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible {
 
 h1 {
   margin:0;
-  color:var(--pink);
+  color:#ff40df;
   font-size:50px;
   font-weight:900;
   line-height:1.2;
   letter-spacing:.2px;
+  text-shadow:0 0 5px #ff00cc,
+              0 0 15px #ff00cc,
+              0 0 30px #ff00cc,
+              0 0 60px #ff00cc;
+}
+
+.best {
+  animation:bestBlink 5s infinite;
+}
+
+.other {
+  animation:otherBlink 5s infinite;
+}
+
+@keyframes bestBlink {
+  0%, 25%, 45%, 85%, 100% {
+    opacity:1;
+  }
+  30%, 40%, 90%, 98% {
+    opacity:0;
+  }
+}
+
+@keyframes otherBlink {
+  0%, 40%, 90%, 100% {
+    opacity:0;
+  }
+  45%, 85% {
+    opacity:1;
+  }
 }
 
 #filters {
