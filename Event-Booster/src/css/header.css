@@ -86,12 +86,12 @@ select:focus-visible {
     0 0 60px #ff00cc;
 }
 
-.hero h1 .best {
+.hero span .best {
   display: inline-block;
   animation: bestBlink 5s infinite;
 }
 
-.hero h1 .other {
+.hero span .other {
   display: inline-block;
   animation: otherBlink 5s infinite;
 }
